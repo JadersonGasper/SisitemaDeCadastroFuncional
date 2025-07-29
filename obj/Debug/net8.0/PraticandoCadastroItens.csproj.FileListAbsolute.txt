@@ -1,0 +1,14 @@
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\bin\Debug\net8.0\PraticandoCadastroItens.exe
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\bin\Debug\net8.0\PraticandoCadastroItens.deps.json
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\bin\Debug\net8.0\PraticandoCadastroItens.runtimeconfig.json
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\bin\Debug\net8.0\PraticandoCadastroItens.dll
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\bin\Debug\net8.0\PraticandoCadastroItens.pdb
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.AssemblyInfoInputs.cache
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.AssemblyInfo.cs
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.csproj.CoreCompileInputs.cache
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.dll
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\refint\PraticandoCadastroItens.dll
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.pdb
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\PraticandoCadastroItens.genruntimeconfig.cache
+C:\Users\jader\source\repos\PraticandoCadastroItens\PraticandoCadastroItens\obj\Debug\net8.0\ref\PraticandoCadastroItens.dll
